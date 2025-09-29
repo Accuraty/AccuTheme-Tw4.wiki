@@ -1,8 +1,8 @@
-### Step 1 - Colors and Fonts
+# Step 1 - Colors and Fonts
 
-Note: below we are **optionally** disabling all the Tw4 default colors (e.g. bg-red-500 stops working)
+**Note:** below we are **optionally** disabling all the Tw4 default colors (e.g. bg-red-500 stops working)
 
-tailwind.css
+src/tailwind.css
 ```
 @import "tailwindcss";
 
