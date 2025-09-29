@@ -14,7 +14,7 @@ src/tailwind.css
   --color-glacier: oklch(88% 0.04 239);
   ...
 
-  --font-display: "Mona Sans", sans-serif;
+  --font-display: "MuseoModerno", sans-serif;
   --font-sans: "Inter", sans-serif;
 }
 ```
